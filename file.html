@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <link rel="icon" href="C:\Users\dahb\Downloads\html_icon.png">
+    <title>rahaf</title>
+</head>
+<body>
+    <header>
+        <h1 id="top">heading 1:HTML Assignment Title</h1>
+        <h2>heading 2:module overview</h2>
+        <h3>heading 3:sub-topic Breakdown</h3>
+        <h4>heading 4:Detail Section</h4>
+        <h5>heading 5:Minor Note</h5>
+        <h6>heading 6:Version Info</h6>
+        <h4>Navigation Menu:</h4>
+        <p><a href="#about">1. Internal Navigation(Jump to About)</a>|<a href="product.html" target="_blank">2. Next Page in Same Website</a>|<a href="https://developer.mozilla.org/" target="_blank">3. External Link (MDN).</a>|<a href="mailto:faresrahaf45@gmail.com">4. Email Link </a>|<a href="tel:+96181654075">5. Telephone Link</a>|<a href="C:\Users\dahb\OneDrive\Desktop\image.jpg" download="C:\Users\dahb\OneDrive\Desktop\image.jpg">6. Download Image LINK</a></p>
+    </header>
+    <main>
+        <hr>
+        <h2>Text Formatting Elements</h2>
+        <P>This paragraph demonstrates various text inline formating element:<i>emphazed text (em),</i><mark>highlighted text (mark),</mark><strong>strong text (strong),</strong>and<u>underlined text (u).</u></P>
+        <br><p>This sentence appears after a forced line break (br)</p>
+        <hr>
+        <h2>Preformatted Text & Address</h2>
+    <pre>function calculategrade(score){
+    if (score >=90) return "A";
+    return "B";
+}
+        </pre>
+        <p>Submitted by:Student Developer</p>
+        <p>Departement of computer science</p>
+        <p>Email:<a href="mailto:faresrahaf45@gmail.com">student@example.com</a></p>
+        <hr>
+        <h2>Image Demonstration</h2>
+        <img src="C:\Users\dahb\OneDrive\Desktop\image.jpg" alt="yellow building" width="300" height="150">
+        <hr>
+        <h2>Lists</h2>
+        <h3>Ordered List(ol)</h3>
+        <OL type="1">
+            <li>first Step:Learn HTML tags</li>
+            <li>second Step:Create the layout</li>
+            <li>Third Step: Test in browser</li>
+        </OL>
+        <h3>UnOrdered List(ul) with Nested Lists</h3>
+        <ul type="disk">
+            <li>Frontend Web Developement
+                <ul type="circle">
+                    <li>HTML5
+                       <ul type="Square">
+                            <li>Semantic Tags </li> 
+                            <li>Forms and inputs</li>
+                       </ul>
+                    </li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                </ul>
+            </li>
+            <li>Backend Web development
+                <ul type="circle">
+                    <li>Node.js</li>
+                    <li>Databases</li>
+                </ul>
+            </li>
+        </ul>
+    <h3>Description List(dl,dt,dd)</h3>
+<dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language - defines the structure of web documents</dd>
+    <dt>Browser</dt>
+    <dd>A software application used to access and view websites</dd>
+</dl>
+<hr>
+<h3>Table with Colspan & Rowspan</h3>                         
+<table border="2">
+    <caption>Student Academic Results Summary</caption>
+    <tr>
+        <th rowspan="2">Student Name</th>
+        <th colspan="2">Scores</th>
+        <th rowspan="2">Final Grade</th>
+    </tr>
+    <tr>
+        <th> Assignments</th>
+        <th>exams</th>
+    </tr>
+    <tr>
+        <td>Jane Doe</td>
+        <td>95</td>
+        <td>92</td>
+        <td>A</td>
+    </tr>
+    <tr>
+        <td>John Smith</td>
+        <td>88</td>
+        <td>84</td>
+        <td>B</td>
+    </tr>
+    </table>
+    <hr>
+    <h2 id="about">Interactive Form Controls</h2>
+    <br>
+    <label for="your name">Full Name (Text Input):</label>
+    <br>
+    <input type="text" placeholder="your name" id="your name" name="your name">
+    <br><br>
+
+    <label for="password">password(password input):</label>
+    <br>
+    <input type="password" placeholder="your password" id="password" name="password">
+    <br><br>
+
+    <label for="email">email address(email input):</label>
+    <br> 
+    <input type="email" placeholder="your email" id="email" name="email">
+    <br><br>
+
+    <label for="age"> age(number Input):</label>
+    <br>
+    <input type="number" placeholder="your age" id="age" name="age" min="18" max="64">
+    <br><br>
+     
+    <p>Gender(Radio Input)</p>
+    <input type="radio" id="female" name="rrr">
+    <label for="female">female:</label>
+    <br>
+    <input type="radio" id="male" name="rrr">
+    <label for="male">male:</label>
+    <br><br>
+
+     <p>Topics (checkbox Input):</p>
+    <input type="checkbox" id="Web" name="Web">
+    <label for="Web">Web Development</label>
+    <br>
+    <input type="checkbox" id="Databases" name="Databases">
+    <label for="Databases">Databases</label>
+    <br><br>
+
+    <label for="List">Preferred Browser(Input List):</label>
+    <input type="number" id="List" name="List"  list="region">
+    <datalist id="region">
+     <option value="1">lebanon</option>
+    <option value="2">palestine</option>
+    <option value="3">south korea</option>
+    </datalist>
+    <br><br>
+
+    <label for="select"> Academic level( select):</label>
+    <select id="select" name="select" >
+        <option value="1" selected>Undergraduate</option>
+        <option value="2">Postgraduate</option>
+        <option value="3">doctorate</option>
+    </select>
+    <br><br>
+
+         <label for="textarea">feedback (textarea ):</label>
+        <textarea type="" id="textarea" name="textarea" rows="3" cols="30" placeholder="enter feedback here ..."></textarea>
+        <br>
+        <button type="submit">Submit form</button>
+        <button type="reset">reset form</button>
+    </main>
+    <footer>
+        <p>&copy 2026 HTML Assignment Solution. All right reserved</p>
+        <a href="#top">Back to top</a>
+    </footer>
+</body>
+</html>
